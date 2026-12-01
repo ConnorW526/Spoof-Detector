@@ -49,11 +49,11 @@ Monitors beacons live and prints a SPOOF or NEW alert whenever it sees a network
 
 **3. Test it (simulate an evil twin)**
 ```bash
-sudo airbase-ng -e CoreNet -c 6 attack0
+sudo airbase-ng -e [NETWORK] -c 6 attack0
 ```
-Broadcasts a fake "CoreNet" access point from the second card. CoreNet's real BSSIDs are in the baseline but this fake one's MAC isn't, so the detector flags it:
+Broadcasts a fake "[NETWORK]" access point from the second card. [NETWORK]'s real BSSIDs are in the baseline but this fake one's MAC isn't, so the detector flags it:
 ```
-[SPOOF] 'CoreNet' from unknown BSSID 00:c0:ca:b9:60:93
+[SPOOF] '[NETWORK]' from unknown BSSID 00:c0:ca:b9:60:93
 ```
 
 ## Limitations
